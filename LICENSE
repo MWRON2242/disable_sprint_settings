@@ -1,0 +1,58 @@
+Disable Sprint Settings Non-Commercial Share-Alike License
+Version 1.0
+
+Copyright (c) 2026 Jeffx
+
+This license applies to Disable Sprint Settings source code, compiled
+binaries, assets, documentation, and any modified or derived version of the
+project, except for third-party components that are distributed under their
+own licenses.
+
+Permission is granted, free of charge, to any person obtaining a copy of this
+project to download, use, inspect, decompile, study, modify, build, and
+redistribute the project or modified versions, subject to all of the following
+conditions:
+
+1. Non-commercial use only.
+   The project and any modified or derived version may be used, shared, or
+   redistributed only for non-commercial purposes. Commercial use is not
+   permitted without explicit written permission from the copyright holder.
+
+2. No commercial redistribution.
+   You may not sell, rent, license for a fee, monetize, or commercially
+   redistribute the project, modified versions, compiled builds, forks,
+   paid modpack distributions, paid server-exclusive distributions, or any
+   substantially derived work without explicit written permission from the
+   copyright holder.
+
+3. Source availability for modified versions.
+   If you publicly distribute a modified version, fork, or rebuilt binary of
+   this project, you must also provide the complete corresponding source code
+   for that distributed version in a reasonably accessible form.
+
+4. Same license for modified versions.
+   Any publicly distributed modified version, fork, or rebuilt binary must be
+   licensed under this same license. You may not impose additional restrictions
+   that prevent recipients from exercising the non-commercial rights granted by
+   this license.
+
+5. Attribution and notices.
+   You must preserve this license text, copyright notices, and reasonable
+   attribution to the original project in all source and binary redistributions.
+
+6. Third-party licenses.
+   This license does not replace or override the licenses of Minecraft, Forge,
+   Java, bundled libraries, or any other third-party dependency. You are
+   responsible for complying with those licenses separately.
+
+7. No warranty.
+   THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR COMPATIBILITY WITH
+   ANY PARTICULAR GAME VERSION, LAUNCHER, MOD LOADER, MODPACK, SERVER, OR
+   OPERATING SYSTEM. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS
+   BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, WORLD CORRUPTION, OR OTHER
+   LIABILITY ARISING FROM USE OF THE PROJECT.
+
+For commercial licensing permission, contact the project owner through the
+official project repository or release page.
